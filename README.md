@@ -1,30 +1,24 @@
-## Hi there 👋
+<div align="center">
 
-<!--<div align="center">
+<img src="https://capsule-render.vercel.app/api?type=waving&color=FFB6D9&height=200&section=header&text=Shubhi%20Pandey&fontSize=50&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Welcome%20to%20my%20little%20coding%20world!%20🌸&descAlignY=60&descSize=16"/>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,24&height=200&section=header&text=Shubhi%20Pandey&fontSize=50&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Building%20Beautiful%20Things%20with%20Code%20%E2%9C%A8&descAlignY=55&descSize=17"/>
-
-### 🌸 Hey there! I'm Shubhi!
-
-💗 B.Tech Computer Science & Engineering Student  
-💻 Developer | AI & ML Enthusiast  
-🌷 Learning, Building & Growing Every Day!
+<img src="https://readme-typing-svg.demolab.com?font=Georgia&size=23&duration=3000&pause=1000&color=E6A4C9&center=true&vCenter=true&width=600&lines=Hey+there!+I'm+Shubhi+%F0%9F%8C%B8;B.Tech+Computer+Science+Student;AI+%26+ML+Enthusiast;Building+Beautiful+Things+with+Code+%E2%9C%A8"/>
 
 </div>
 
 ---
 
-## 🎀 About Me
+## 🌷 About Me
 
 ```python
 class Developer:
     name = "Shubhi Pandey"
-    role = "Computer Science Student"
+    education = "B.Tech CSE"
 
     interests = [
         "Python",
-        "Data Analytics",
         "Machine Learning",
+        "Data Analytics",
         "Web Development"
     ]
 
